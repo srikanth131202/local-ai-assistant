@@ -1,0 +1,5 @@
+INFO: System boot completed
+WARNING: Disk usage reached 80%
+ERROR: Failed to connect to database
+CRITICAL: Memory usage exceeded threshold
+INFO: CPU usage normal
